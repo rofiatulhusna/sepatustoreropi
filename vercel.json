@@ -8,13 +8,12 @@
         { "src": "/build/(.*)", "dest": "/public/build/" },
         { "src": "/(.*)", "dest": "/api/index.php" }
     ],
-    "public": true,
     "buildCommand": "vite build",
     "outputDirectory": "public",
     "env": {
         "APP_ENV": "production",
         "APP_DEBUG": "false",
-        "APP_URL": "http://localhost",
+        "APP_URL": "https://sepatustoreropi.vercel.app",
         "APP_KEY": "base64:jJ6MZHYp1J+pppwxz33bZLsXYZpdj07bsQzj4YjaMrg=",
         "APP_CONFIG_CACHE": "/tmp/config.php",
         "APP_EVENTS_CACHE": "/tmp/events.php",
