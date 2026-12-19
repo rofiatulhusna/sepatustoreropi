@@ -3,19 +3,21 @@
     "framework": null,
     "fluid": false,
     "functions": {
-        "api/index.php": { "runtime": "vercel-php@0.7.4" }
+        "api/index.php": {
+            "runtime": "vercel-php@0.7.4",
+            "excludeFiles": "public/assets/**"
+        }
     },
     "routes": [
-        { "src": "/build/(.*)", "dest": "/public/build/" },
+        { "handle": "filesystem" },
         { "src": "/(.*)", "dest": "/api/index.php" }
     ],
-    "buildCommand": "vite build",
+    "buildCommand": "npm run build",
     "outputDirectory": "public",
     "env": {
         "APP_ENV": "production",
         "APP_DEBUG": "false",
         "APP_URL": "https://sepatustoreropi.vercel.app",
-        "APP_KEY": "base64:jJ6MZHYp1J+pppwxz33bZLsXYZpdj07bsQzj4YjaMrg=",
         "APP_CONFIG_CACHE": "/tmp/config.php",
         "APP_EVENTS_CACHE": "/tmp/events.php",
         "APP_PACKAGES_CACHE": "/tmp/packages.php",
@@ -26,10 +28,6 @@
         "CACHE_STORE": "array",
         "LOG_CHANNEL": "stderr",
         "SESSION_DRIVER": "cookie",
-        "DB_CONNECTION": "mysql",
-        "DB_HOST": "5wz0rw.h.filess.io",
-        "DB_PORT": "61001",
-        "DB_DATABASE": "dbtokoropi_wonderbet",
-        "DB_USERNAME": "dbtokoropi_wonderbet"
+        "DB_CONNECTION": "mysql"
     }
 }
